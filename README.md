@@ -21,6 +21,7 @@ Pull requests are welcome
  * [A curated list of awesome GitHub tools, libraries, resources, and shiny things](https://github.com/fffaraz/awesome-github)
  * [A curated list of awesome Go frameworks, libraries and software. Inspired by awesome-python](https://github.com/avelino/awesome-go)
  * [A curated list of awesome Machine Learning frameworks, libraries and software](https://github.com/josephmisiti/awesome-machine-learning)
+ * [A curated list of embodied AI and robotics tools, datasets, benchmarks and hardware references](https://github.com/fendouai/awesome-embodied-ai)
  * [A curated list of awesome Python frameworks, libraries and software](https://github.com/vinta/awesome-python)
  * [A curated list of awesome Scala frameworks, libraries and software](https://github.com/lauris/awesome-scala)
  * [A curated list of awesome Swift frameworks, libraries and software. Inspired by awesome-php](https://github.com/Wolg/awesome-swift)
