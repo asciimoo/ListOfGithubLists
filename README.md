@@ -45,6 +45,7 @@ Pull requests are welcome
  * [Collection of interesting new networks and tech aiming at decentralisation (in some form)](https://github.com/redecentralize/alternative-internet)
  * [Collection of useful .gitignore templates](https://github.com/github/gitignore)
  * [Collection of useful scripts, tutorials, and other Python-related things](https://github.com/rasbt/python_reference)
+ * [Curated public health and clinical reference directory for Vietnam and Southeast Asia: 60 browser-private clinical calculators, 52 health quizzes, 134,700+ medical and BHYT facilities, 5 Agent Skills, and zero-auth Remote MCP](https://github.com/healthvietnam/healthvietnam.com)
  * [Definitive list of lists curated on github](https://github.com/jnv/lists)
  * [Developer tools that work across languages: command line, Git, API clients, databases, containers, tunnels, linters and debugging aids](https://github.com/open-lists/awesome-dev-tools)
  * [Frontend development bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks)
